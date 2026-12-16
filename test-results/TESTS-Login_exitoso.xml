@@ -1,0 +1,43 @@
+<testsuite name="Login_exitoso.Inicio de sesión" tests="1" errors="0" failures="0" skipped="0" time="4.255852" timestamp="2026-12-15T16:27:43.855052" hostname="ML-REOR-7697"><testcase classname="Login_exitoso.Inicio de sesión" name="Login exitoso con credenciales validas" status="passed" time="4.255852"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Login exitoso con credenciales validas
+    Given Estoy en la pagina de inicio de sesión ... passed in 1.941s
+    When ingreso con el usuario "student" ... passed in 0.663s
+    And ingreso la contraseña "Password123" ... passed in 0.316s
+    And doy clic en el boton de Submit ... passed in 1.237s
+    Then deberia ser redirigido a la pagina de login exitoso ... passed in 0.018s
+    And deberia visualizar el mensaje de inicio de sesión exitoso ... passed in 0.034s
+    And deberia visualizar el boton de Log out ... passed in 0.046s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+HEADLESS=None
+is_headless=False
+
+Screenshot final agregado
+Screenshots válidos: 8
+Generando PDF en: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\evidencias\Login_exitoso_con_credenciales_validas_20261215_162739.pdf
+PDF corporativo generado correctamente
+C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\evidencias\Login_exitoso_con_credenciales_validas_20261215_162739.pdf
+Cerrando navegador...
+
+Captura del paso 1: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_exitoso_con_credenciales_validas\01_paso.png
+Captura del paso 2: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_exitoso_con_credenciales_validas\02_paso.png
+Captura del paso 3: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_exitoso_con_credenciales_validas\03_paso.png
+Captura del paso 4: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_exitoso_con_credenciales_validas\04_paso.png
+Captura del paso 5: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_exitoso_con_credenciales_validas\05_paso.png
+Captura del paso 6: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_exitoso_con_credenciales_validas\06_paso.png
+Captura del paso 7: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_exitoso_con_credenciales_validas\07_paso.png
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+
+]]>
+</system-err></testcase></testsuite>

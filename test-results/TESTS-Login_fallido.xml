@@ -1,0 +1,81 @@
+<testsuite name="Login_fallido.Inicio de sesión fallido" tests="2" errors="0" failures="0" skipped="0" time="5.690196" timestamp="2026-12-15T16:31:33.340441" hostname="ML-REOR-7697"><testcase classname="Login_fallido.Inicio de sesión fallido" name="Login fallido con credenciales invalidas -- @1.1 " status="passed" time="2.827137"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario Outline: Login fallido con credenciales invalidas -- @1.1 
+    Given Estoy en la pagina de inicio de sesión ... passed in 2.099s
+    When ingreso con el usuario "student" ... passed in 0.377s
+    And ingreso la contraseña "Password" ... passed in 0.191s
+    And doy clic en el boton de Submit ... passed in 0.086s
+    Then deberia permanecer en la misma pagina de login ... passed in 0.007s
+    And deberia aparecer un mensaje de error "Your password is invalid!" ... passed in 0.067s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+HEADLESS=None
+is_headless=False
+
+Screenshot final agregado
+Screenshots válidos: 7
+Generando PDF en: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\evidencias\Login_fallido_con_credenciales_invalidas_--_@1.1__20261215_163118.pdf
+PDF corporativo generado correctamente
+C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\evidencias\Login_fallido_con_credenciales_invalidas_--_@1.1__20261215_163118.pdf
+Cerrando navegador...
+
+Captura del paso 1: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_fallido_con_credenciales_invalidas_--__1_1_\01_paso.png
+Captura del paso 2: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_fallido_con_credenciales_invalidas_--__1_1_\02_paso.png
+Captura del paso 3: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_fallido_con_credenciales_invalidas_--__1_1_\03_paso.png
+Captura del paso 4: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_fallido_con_credenciales_invalidas_--__1_1_\04_paso.png
+Captura del paso 5: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_fallido_con_credenciales_invalidas_--__1_1_\05_paso.png
+Captura del paso 6: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_fallido_con_credenciales_invalidas_--__1_1_\06_paso.png
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+
+]]>
+</system-err></testcase><testcase classname="Login_fallido.Inicio de sesión fallido" name="Login fallido con credenciales invalidas -- @1.2 " status="passed" time="2.863059"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario Outline: Login fallido con credenciales invalidas -- @1.2 
+    Given Estoy en la pagina de inicio de sesión ... passed in 1.885s
+    When ingreso con el usuario "usuario_falso" ... passed in 0.251s
+    And ingreso la contraseña "Password123" ... passed in 0.558s
+    And doy clic en el boton de Submit ... passed in 0.082s
+    Then deberia permanecer en la misma pagina de login ... passed in 0.024s
+    And deberia aparecer un mensaje de error "Your username is invalid!" ... passed in 0.063s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+HEADLESS=None
+is_headless=False
+
+Screenshot final agregado
+Screenshots válidos: 7
+Generando PDF en: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\evidencias\Login_fallido_con_credenciales_invalidas_--_@1.2__20261215_163128.pdf
+PDF corporativo generado correctamente
+C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\evidencias\Login_fallido_con_credenciales_invalidas_--_@1.2__20261215_163128.pdf
+Cerrando navegador...
+
+Captura del paso 1: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_fallido_con_credenciales_invalidas_--__1_2_\01_paso.png
+Captura del paso 2: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_fallido_con_credenciales_invalidas_--__1_2_\02_paso.png
+Captura del paso 3: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_fallido_con_credenciales_invalidas_--__1_2_\03_paso.png
+Captura del paso 4: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_fallido_con_credenciales_invalidas_--__1_2_\04_paso.png
+Captura del paso 5: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_fallido_con_credenciales_invalidas_--__1_2_\05_paso.png
+Captura del paso 6: C:\Users\juasanva\OneDrive - Efectivo Ltda\Documentos\Capacitacion\Capacitacion\screenshots\Login_fallido_con_credenciales_invalidas_--__1_2_\06_paso.png
+
+]]>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+
+
+
+]]>
+</system-err></testcase></testsuite>
